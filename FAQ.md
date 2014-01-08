@@ -1,4 +1,4 @@
-We tried to provide [examples](/examples) to demonstrate as much features as we could, instead of having some boring outdated documentation. If ever you have some questions, submit a ticket.
+We tried to provide [examples](../examples) to demonstrate as much features as we could, instead of having some boring outdated documentation. If ever you have some questions, submit a ticket.
 
 ### How to make features not starting on the left side?
 There are some discussions wether the category/groups labels should be outside the drawing area, on the left. This pauses other problems (what to do with large category names? How to accomodate low resolution screens?). The solution is to add a <code>marginLeft:150</code> to have a margin of 150 pixels on the left

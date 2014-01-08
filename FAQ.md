@@ -7,3 +7,6 @@ There are some discussions wether the category/groups labels should be outside t
               marginLeft:150
             });
 ```
+
+### browser is cool, but I need to have a SVG figure for a paper
+Thanks to Mike Bostock (once more), install [svg crowbar](http://nytimes.github.io/svg-crowbar/). You can then open the saved file in inkscape or photoshop and be ready to be famous. 

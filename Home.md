@@ -1,4 +1,3 @@
 
-
 Welcome to the pviz wiki!
-[FAQ](FAQ)
+[wiki/FAQ](FAQ)
